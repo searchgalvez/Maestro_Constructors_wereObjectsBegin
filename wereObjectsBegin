@@ -1,0 +1,10 @@
+class Spaceship:
+    def __init__(self):
+        self.shield = 50
+        self.hp = 150
+        self.ammo = 20
+
+ship1 = Spaceship()
+ship2 = Spaceship()
+
+print("Ship1 HP:", ship1.hp, "| Ship2 HP:", ship2.hp)
